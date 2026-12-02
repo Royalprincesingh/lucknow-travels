@@ -262,3 +262,5 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .booking-date-field:focus-within input.empty,.booking-date-field:focus-within input.empty::-webkit-datetime-edit{color:#181e18}
 .booking-date-field:focus-within .field-placeholder{display:none}
 @media(max-width:680px){.booking-time-field .booking-time-select,.booking-date-field input[type=date]{font-size:16px;min-height:30px}}
+
+.whatsapp-handoff-note{font:12px/1.5 Arial,sans-serif;color:#586357;margin:0;text-align:center;grid-column:1/-1}.dialog-form .luxury-gold-button,.ticket-fields .luxury-gold-button{background:linear-gradient(115deg,#064333,#0c6144);border-color:#0a593e;font-size:18px;white-space:normal}
