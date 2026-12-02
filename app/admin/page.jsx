@@ -1,0 +1,1 @@
+import Admin from '../../components/Admin';export const metadata={title:'Admin | Enquiry management',robots:{index:false,follow:false}};export default function AdminPage(){return <main className="container section"><p className="eyebrow">OPERATOR CONSOLE</p><h1>Enquiry management.</h1><Admin/></main>}
