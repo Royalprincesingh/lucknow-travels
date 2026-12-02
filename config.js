@@ -1,1 +1,0 @@
-window.TRAVEL_CONFIG = { businessName: "Lucknow Travel", whatsapp: "", phone: "", address: "Near Nagar Nigam, Hazratganj, Lucknow, Uttar Pradesh", listing: "https://www.justdial.com/Lucknow/Lucknow-travel-Near-Nagar-Nigam-Hazratganj/0522PX522-X522-160610180136-K1C7_BZDET" };
