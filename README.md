@@ -1,32 +1,37 @@
-# Lucknow Travel
+# Lucknow Travel — Next.js
 
-Responsive taxi and car rental website for Hazratganj, Lucknow. All vehicle categories, routes and service offerings are illustrative until verified by the operator. The site does not invent a phone number, price, ratings or confirmed availability.
+Next.js 16 App Router, React 19, responsive cinematic landing page and native route handlers.
 
-## Run locally
+## Local development
 
-Requires Node.js 20 or later. There are no external npm dependencies.
+Requires Node.js 20.9+ (Node.js 22 recommended).
 
-```sh
+```bash
+npm install
+cp .env.example .env.local
+# Set ADMIN_PASSWORD to a unique random password of at least 16 characters.
+# Set NEXT_PUBLIC_WHATSAPP only to the verified international number.
+npm run dev
+```
+
+Website: http://localhost:3000
+Admin: http://localhost:3000/admin
+Health: http://localhost:3000/api/health
+
+```bash
 npm test
-export ADMIN_PASSWORD="$(openssl rand -hex 24)"
-echo "$ADMIN_PASSWORD" # store securely; do not commit this value
+npm run build
 npm start
 ```
 
-Open http://127.0.0.1:8080/ and http://127.0.0.1:8080/admin.html. The admin login uses the configured password. Set a persistent unique password via your process manager for production.
+## Migration
+All 12 public routes and admin are now React pages. Old .html URLs redirect to the equivalent routes. The original data/enquiries.json format and enquiry API endpoints remain compatible. Existing sessions need a fresh login after restart. Back up data/ before deployment. Use a single Node process with a persistent writable data directory; file storage and in-memory sessions are not suitable for horizontally scaled/serverless hosting.
 
-## Configure before launch
+## Images and business verification
+Place the generated hero.webp, sedan.webp, mpv.webp, premium.webp, suv.webp, tempo.webp and van.webp in public/assets/. Included SVG illustrations are fallback assets. All artwork, vehicle options, service descriptions and routes are illustrative, not verified fleet inventory. No fabricated fares, reviews or contact details. Set the verified WhatsApp number before launch and rebuild after changing public environment variables.
 
-- Set verified phone and international WhatsApp number in config.js (digits with country code).
-- Place generated image assets in assets/ as hero.webp, sedan.webp, mpv.webp, premium.webp, suv.webp, tempo.webp, van.webp. Existing SVG illustrations act as fallbacks. The generated photos are illustrative, not verified photos of the operator's fleet.
-- Use Node server behind an HTTPS reverse proxy; set SECURE_COOKIES=1 and configure PORT if necessary.
-- Protect data/ (private enquiry records), back it up, and use a single Node process; the file-based store is not a multi-instance database.
-- Review privacy policy, retention, actual service offerings, and pricing with the operator.
-
-## Features
-
-Home, fleet, local taxi, outstation, airport, one-way, tour packages, corporate, gallery, about, contact, privacy. Booking form supports four trip types, vehicle selection, future pickup validation, return date for round trips, enquiry persistence and optional WhatsApp handoff. Admin panel supports login, counts, listing, status filtering and status changes.
+## Deployment
+Use HTTPS reverse proxy and set SECURE_COOKIES=1 in production. Set TRUST_PROXY=1 only behind a proxy configured to overwrite forwarded IP headers. Protect and back up data/. Configure privacy retention with the operator before public launch. Admin password must never be committed.
 
 ## Scope
-
-This is a starter web application, not a deployed or audited production service. No online payment, driver dispatch, fleet CMS, customer account system or realtime availability. Admin enquiries require the Node server; static preview alone cannot save records.
+Native Next.js enquiry workflow and operator status dashboard. Full fleet CMS, driver dispatch, payments and pricing management are not implemented. Production build, browser testing and deployment must be verified before launch.
