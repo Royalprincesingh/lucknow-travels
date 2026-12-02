@@ -264,3 +264,55 @@ body{background:var(--paper);color:var(--heritage-ink)}
 @media(max-width:680px){.booking-time-field .booking-time-select,.booking-date-field input[type=date]{font-size:16px;min-height:30px}}
 
 .whatsapp-handoff-note{font:12px/1.5 Arial,sans-serif;color:#586357;margin:0;text-align:center;grid-column:1/-1}.dialog-form .luxury-gold-button,.ticket-fields .luxury-gold-button{background:linear-gradient(115deg,#064333,#0c6144);border-color:#0a593e;font-size:18px;white-space:normal}
+
+
+/* Fleet: independent editorial layout, using the installed SUV photography. */
+.fleet-editorial-hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#fffcf4 0%,#faf3e5 53%,#e6ddc5 100%);border-bottom:1px solid #d9c7a8}
+.fleet-editorial-inner{width:min(1450px,calc(100% - 120px));margin:auto;display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,68px);align-items:center;min-height:440px;padding:32px 0}
+.fleet-editorial-copy{position:relative;z-index:1;min-width:0}
+.fleet-editorial-copy .lux-breadcrumb{margin:0 0 26px}
+.fleet-editorial-copy h1{font-size:clamp(43px,5vw,78px);line-height:.99;letter-spacing:-.045em;font-weight:500;margin:0 0 19px;color:#07382b}
+.fleet-editorial-copy h1 em{font-weight:500;font-style:normal;color:#ad652b}
+.fleet-editorial-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:430px;line-height:1.55;color:#536157;font-size:16px;margin:0 0 24px}
+.fleet-editorial-actions,.fleet-card-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.fleet-primary,.fleet-secondary,.fleet-wa-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:43px;padding:10px 17px;border-radius:50px;text-decoration:none;font:700 13px/1.25 Arial,sans-serif;transition:background .2s,transform .2s;white-space:normal}
+.fleet-primary,.fleet-wa-button{background:#073c2d;border:1px solid #073c2d;color:#fff8e9}
+.fleet-primary:hover,.fleet-wa-button:hover{background:#0e5942;color:#fff;transform:translateY(-2px)}
+.fleet-secondary{border:1px solid #bf9b67;color:#174b38;background:#fffaf0}
+.fleet-secondary:hover{background:#f1e3ca}
+.fleet-editorial-meta{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px;color:#58685c;font-size:12px}
+.fleet-editorial-meta span{display:flex;align-items:center;gap:6px}.fleet-editorial-meta svg{color:#a86f36}
+.fleet-editorial-stage{position:relative;isolation:isolate;min-width:0;height:clamp(340px,30vw,445px);display:grid;place-items:center}
+.fleet-stage-ring{position:absolute;z-index:-2;width:78%;aspect-ratio:1;border-radius:50%;border:1px solid #bfa27580;background:radial-gradient(circle,#fff9e9 0%,#e8d9bc 68%,transparent 69%);box-shadow:0 0 0 15px #bd9f6c12}
+.fleet-stage-ring-inner{width:69%;background:none;box-shadow:none;border-style:dashed;opacity:.55}
+.fleet-stage-caption{position:absolute;top:1%;left:6%;display:flex;flex-direction:column;gap:3px;color:#8e6636;z-index:1}
+.fleet-stage-caption span{font-size:10px;font-weight:700;letter-spacing:.18em}.fleet-stage-caption b{font:italic 18px Georgia,serif;color:#28533c}
+.fleet-stage-shadow{position:absolute;z-index:-1;bottom:9%;width:84%;height:13%;border-radius:50%;background:radial-gradient(ellipse,#263a2d77,transparent 71%);filter:blur(11px)}
+.fleet-suv-cutout{position:relative;width:min(100%,600px);aspect-ratio:3840/3240;max-height:100%;display:grid;place-items:center;filter:drop-shadow(0 10px 12px #1e2c2933)}
+.fleet-suv-cutout>img{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:3840/3240;object-fit:contain;clip-path:polygon(3.8% 61%,4% 50%,7% 43%,11% 39%,22% 35.5%,22% 32.5%,27% 31%,32% 25%,37% 22%,43% 19.5%,62% 19%,68% 18%,71% 18.5%,79% 19.5%,86% 22%,90% 25.5%,92% 33%,95.5% 38%,96% 45%,97% 50%,97.5% 57%,96.5% 64%,94% 68%,93% 72.5%,90% 76%,85% 76%,81% 73%,72% 75%,70% 80%,66% 84.5%,60% 85%,56% 82%,54% 77%,27% 76%,24% 80%,20% 83%,13% 83%,9% 80%,7% 75%,6.5% 68%,4% 65%)}
+.fleet-suv-cutout .photo-placeholder{min-height:120px;width:80%;border-radius:14px}
+.fleet-stage-tag{position:absolute;bottom:3%;right:2%;display:flex;align-items:center;gap:9px;padding:10px 15px;border:1px solid #c6a876;background:#fffcf3e8;border-radius:12px;box-shadow:0 8px 22px #674d2420;color:#104632;font-size:14px;font-weight:700}
+.fleet-stage-tag svg{color:#a86a2d;flex:none}.fleet-stage-tag small{display:block;font-size:10px;color:#6c7567;font-weight:400}
+.fleet-collection-section{padding-top:38px;scroll-margin-top:18px}.fleet-collection-section .lux-section-heading{margin-bottom:20px}
+.fleet-filter-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.fleet-filter-bar .lux-filter{margin:0;gap:7px}.fleet-result-count{color:#647366;font-size:12px;white-space:nowrap}
+.fleet-refined-grid{gap:18px}
+.fleet-refined-card{border-radius:16px;background:#fffdf6;box-shadow:0 6px 18px #18382c0a;transition:transform .2s,box-shadow .2s;min-width:0}
+.fleet-refined-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px #18382c16}
+.fleet-refined-card .lux-car-photo{position:relative;aspect-ratio:1.6;background:#241a12;overflow:hidden}
+.fleet-refined-card .lux-car-photo>img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .3s}
+.fleet-refined-card:hover .lux-car-photo>img{transform:scale(1.025)}
+.fleet-photo-link{position:absolute;right:10px;top:10px;display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:#fff9ec;color:#123b2c;border:1px solid #d0b180}
+.fleet-refined-card .lux-card-content{padding:20px}.fleet-refined-card .lux-card-content .lux-kicker{font-size:9px;letter-spacing:.12em}
+.fleet-refined-card .lux-card-content h3{font:600 29px/1.15 Georgia,serif;color:#07382b;margin:8px 0}
+.fleet-refined-card .lux-specs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;padding:12px 0;border-block:1px solid #e6dac5}
+.fleet-refined-card .lux-specs span{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#53675b}
+.fleet-refined-card .lux-specs svg{color:#a86a2d;flex:none}
+.fleet-refined-card .fleet-card-actions>a{flex:1;min-width:0;padding-inline:10px;font-size:12px}
+.fleet-form-link{display:inline-block;margin-top:13px;font-size:12px}
+.lux-about-photo{overflow:hidden}.lux-about-photo>img{object-fit:contain;max-width:100%;height:auto}
+.service-backdrop-fleet .service-backdrop-photo{display:flex;align-items:center;justify-content:center;padding:16px;min-height:0}
+.service-backdrop-fleet .service-backdrop-photo>img{width:100%;height:100%;max-height:100%;min-height:0;object-fit:contain;mask-image:none;border-radius:14px}
+@media(max-width:1000px){.fleet-editorial-inner{width:calc(100% - 52px);min-height:380px;gap:24px}.fleet-editorial-stage{height:340px}.fleet-refined-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.fleet-editorial-inner{width:calc(100% - 32px);display:flex;flex-direction:column;align-items:stretch;gap:4px;min-height:0;padding:24px 0 14px}.fleet-editorial-copy .lux-breadcrumb{margin-bottom:15px}.fleet-editorial-copy h1{font-size:clamp(37px,9vw,49px);margin-bottom:12px}.fleet-editorial-copy>p:not(.lux-breadcrumb):not(.lux-kicker){font-size:14px;margin-bottom:16px}.fleet-editorial-meta{margin-top:15px;gap:10px}.fleet-editorial-stage{height:clamp(230px,66vw,320px)}.fleet-stage-ring{width:66%}.fleet-stage-ring-inner{width:58%}.fleet-suv-cutout{width:min(94%,380px)}.fleet-stage-caption{top:2%;left:2%}.fleet-stage-caption span{font-size:8px}.fleet-stage-caption b{font-size:14px}.fleet-stage-tag{bottom:2%;right:0;padding:7px 10px;font-size:12px}.fleet-collection-section{padding-top:24px}.fleet-filter-bar{display:block;margin-bottom:14px}.fleet-filter-bar .lux-filter{flex-wrap:wrap;gap:6px}.fleet-filter-bar .lux-filter button{padding:8px 11px;font-size:12px}.fleet-result-count{display:block;margin-top:10px}.fleet-refined-grid{grid-template-columns:minmax(0,1fr);gap:14px}.fleet-refined-card .lux-card-content{padding:16px}.fleet-refined-card .lux-card-content h3{font-size:25px}.fleet-refined-card .fleet-card-actions>a{min-height:44px}.service-backdrop-fleet .service-backdrop-photo{padding:5px}}
+@media(prefers-reduced-motion:reduce){.fleet-primary,.fleet-secondary,.fleet-wa-button,.fleet-refined-card,.fleet-refined-card .lux-car-photo>img{transition:none}}
