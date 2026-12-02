@@ -213,3 +213,38 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .home,.lux-inner{background:#faf5eb}
 @media(min-width:681px) and (max-width:1300px){.shared-heritage-hero .lux-inner-copy{width:calc(100% - 90px)}}
 @media(max-width:680px){.heritage-hero .shared-heritage-photo{height:100%;max-height:645px}.heritage-hero .shared-heritage-photo>img{width:100%;height:100%;object-position:57% bottom;mask-image:none}.heritage-hero .shared-heritage-shade{background:linear-gradient(180deg,#fff8eff5 0%,#fff8eff0 22%,#fff8ef99 39%,transparent 61%,#faf1e4 82%)}.shared-heritage-hero{min-height:340px}.shared-heritage-hero .lux-inner-copy{width:calc(100% - 48px);padding:32px 0 48px}.shared-heritage-hero .lux-inner-copy>h1{max-width:100%;font-size:clamp(34px,8.8vw,53px)}.shared-heritage-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:90%}.shared-heritage-hero .shared-heritage-photo>img{width:100%;mask-image:none;object-position:60% center}.shared-heritage-hero .shared-heritage-shade{background:linear-gradient(90deg,#fff8eff5,#fff8efcb 48%,#fff8ef75 100%)}}
+
+
+/* Individual inner-page artwork. Homepage retains its original photographic scene. */
+.service-themed-hero{position:relative;isolation:isolate;overflow:hidden;min-height:350px;display:flex;align-items:center;padding:0;background:#faf3e6;border-bottom:1px solid #d8bd9b}
+.service-themed-hero .lux-inner-copy{position:relative;z-index:1;width:min(1540px,calc(100% - clamp(70px,12vw,198px)));padding:50px 0 56px}
+.service-themed-hero .lux-inner-copy>h1{max-width:55%;font-size:clamp(38px,4.1vw,65px)}
+.service-themed-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:min(520px,49%);color:#344c40}
+.service-backdrop{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-1;background:linear-gradient(105deg,#fffaf1 10%,#f7edda 55%,#e9d8bc);color:#9d793e}
+.service-backdrop-grid{position:absolute;inset:0 0 0 45%;opacity:.24;background-image:linear-gradient(#b6a07a35 1px,transparent 1px),linear-gradient(90deg,#b6a07a35 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(90deg,transparent,#000)}
+.service-backdrop-orbit{position:absolute;right:5%;top:-45%;width:48%;aspect-ratio:1;border:1px solid #b6945c55;border-radius:50%;box-shadow:0 0 0 32px #b6945c12,0 0 0 65px #b6945c0b}
+.service-backdrop-art{position:absolute;right:2%;bottom:-3%;width:48%;height:95%;color:#9d793e;opacity:.8}
+.service-backdrop-label{position:absolute;right:5%;bottom:5%;font-size:10px;letter-spacing:.22em;color:#86673f;font-weight:600}
+.service-backdrop-photo{position:absolute;right:2%;top:0;bottom:0;width:46%;display:grid;place-items:center}
+.service-backdrop-photo img{width:100%;height:100%;object-fit:contain;mask-image:linear-gradient(90deg,transparent,#000 13%,#000 93%,transparent)}
+.service-backdrop-photo .photo-placeholder{display:none}
+.service-backdrop-fleet{background:linear-gradient(105deg,#fffaf1 22%,#f2e7d2 58%,#d4c5a9)}
+.service-backdrop-city{background:linear-gradient(105deg,#fffaf1 18%,#f0edda 55%,#d9e4d3);color:#607c53}
+.service-backdrop-road{background:linear-gradient(105deg,#fffaf1 18%,#f1e6cc 50%,#c7d7bd)}
+.service-backdrop-road .service-backdrop-art,.service-backdrop-city .service-backdrop-art{color:#69815b}
+.service-backdrop-airport{background:linear-gradient(105deg,#fffaf1 18%,#e9eee5 56%,#cbdedb)}
+.service-backdrop-flight{background:linear-gradient(105deg,#fffaf1 18%,#eef0e3 53%,#bcd6d7)}
+.service-backdrop-flight .service-backdrop-art,.service-backdrop-airport .service-backdrop-art{color:#477e80}
+.service-backdrop-rail{background:linear-gradient(105deg,#fffaf1 18%,#ece6d0 53%,#bfd1b8)}
+.service-backdrop-rail .service-backdrop-art{color:#58734f}
+.service-backdrop-bus{background:linear-gradient(105deg,#fffaf1 18%,#f2e6ce 53%,#e0c29a)}
+.service-backdrop-route{background:linear-gradient(105deg,#fffaf1 18%,#f4ebd6 53%,#d7e0ce)}
+.service-backdrop-tour{background:linear-gradient(105deg,#fffaf1 18%,#f5e4cc 53%,#e6c5a4)}
+.service-backdrop-office{background:linear-gradient(105deg,#fffaf1 18%,#ede7d7 53%,#c5d6c9)}
+.service-backdrop-office .service-backdrop-art{color:#557364}
+.service-backdrop-gallery{background:linear-gradient(105deg,#fffaf1 18%,#f2dfc6 53%,#d8bfa5)}
+.service-backdrop-heritage{background:linear-gradient(105deg,#fffaf1 18%,#f3e6cc 53%,#e4c7a0)}
+.service-backdrop-contact{background:linear-gradient(105deg,#fffaf1 18%,#e9eedc 53%,#cadbc6)}
+.service-backdrop-contact .service-backdrop-art{color:#60816a}
+.service-backdrop-privacy{background:linear-gradient(105deg,#fffaf1 18%,#f0eadb 53%,#d9dfce)}
+@media(max-width:680px){.service-themed-hero{min-height:0}.service-themed-hero .lux-inner-copy{width:calc(100% - 40px);padding:30px 0 160px}.service-themed-hero .lux-inner-copy>h1{max-width:100%;font-size:clamp(32px,8.5vw,48px)}.service-themed-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:100%;font-size:14px}.service-backdrop-art,.service-backdrop-photo{width:72%;height:155px;right:3%;bottom:0;top:auto}.service-backdrop-orbit{width:76%;top:auto;bottom:-40%}.service-backdrop-label{bottom:3%;font-size:8px}.service-backdrop-grid{inset:50% 0 0 0}}
