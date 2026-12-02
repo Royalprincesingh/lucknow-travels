@@ -1,0 +1,1 @@
+const menu=document.querySelector('.menu'),nav=document.querySelector('#navlinks');menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))};document.querySelectorAll('[data-listing]').forEach(a=>{a.href=window.TRAVEL_CONFIG.listing;a.target='_blank';a.rel='noopener'});
