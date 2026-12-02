@@ -194,3 +194,22 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .heritage-hero .luxury-hero-grid{width:min(1540px,calc(100% - clamp(70px,12vw,198px)))}
 @media(min-width:681px) and (max-width:1300px){.heritage-hero .luxury-hero-grid{width:calc(100% - 90px)}.botanical-garden{left:-40px;width:118px}.botanical-canopy{left:-43px;width:110px}}
 @media(max-width:680px){.heritage-hero .luxury-hero-grid{width:calc(100% - 40px)}.botanical-canopy{top:-30px;left:-48px;width:100px;opacity:.75}.botanical-garden{top:390px;bottom:auto;left:-48px;width:105px;opacity:.85}.heritage-hero .heritage-copy{padding-left:8px}}
+
+
+/* One shared public-page background. Photo, overlay and botanical SVG remain independent. */
+.heritage-hero,.shared-heritage-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(100deg,#fcf4e7,#e6d8c1)}
+.shared-heritage-backdrop,.shared-heritage-photo,.shared-heritage-shade{position:absolute;inset:0;pointer-events:none}
+.shared-heritage-backdrop{z-index:-1;overflow:hidden}
+.shared-heritage-photo{background:linear-gradient(110deg,#fcf4e7,#e6d8c1)}
+.shared-heritage-photo>img{position:absolute;left:0;bottom:0;width:92%;height:100%;display:block;object-fit:cover;object-position:center 78%;mask-image:linear-gradient(90deg,#000 0%,#000 86%,transparent 100%)}
+.shared-heritage-photo .photo-placeholder{display:none}
+.shared-heritage-shade{background:linear-gradient(90deg,#fff8eff5 0%,#fff8efdc 15%,#fff8ef95 27%,#fff8ef10 47%,transparent 58%)}
+.shared-heritage-hero{min-height:380px;display:flex;align-items:center;padding:0;border-bottom:1px solid #d8bd9b}
+.shared-heritage-hero .lux-inner-copy{position:relative;z-index:1;width:min(1540px,calc(100% - clamp(70px,12vw,198px)));padding:42px 0 54px}
+.shared-heritage-hero .lux-inner-copy>h1{max-width: min(650px,52%);font-size:clamp(38px,4vw,65px)}
+.shared-heritage-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:min(500px,45%);color:#344c40}
+.shared-heritage-hero .shared-heritage-shade{background:linear-gradient(90deg,#fff8eff5 0%,#fff8efdc 15%,#fff8ef95 27%,#fff8ef10 47%,transparent 58%)}
+.shared-heritage-hero .botanical-garden{bottom:-18px;top:auto}
+.home,.lux-inner{background:#faf5eb}
+@media(min-width:681px) and (max-width:1300px){.shared-heritage-hero .lux-inner-copy{width:calc(100% - 90px)}}
+@media(max-width:680px){.heritage-hero .shared-heritage-photo{height:100%;max-height:645px}.heritage-hero .shared-heritage-photo>img{width:100%;height:100%;object-position:57% bottom;mask-image:none}.heritage-hero .shared-heritage-shade{background:linear-gradient(180deg,#fff8eff5 0%,#fff8eff0 22%,#fff8ef99 39%,transparent 61%,#faf1e4 82%)}.shared-heritage-hero{min-height:340px}.shared-heritage-hero .lux-inner-copy{width:calc(100% - 48px);padding:32px 0 48px}.shared-heritage-hero .lux-inner-copy>h1{max-width:100%;font-size:clamp(34px,8.8vw,53px)}.shared-heritage-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:90%}.shared-heritage-hero .shared-heritage-photo>img{width:100%;mask-image:none;object-position:60% center}.shared-heritage-hero .shared-heritage-shade{background:linear-gradient(90deg,#fff8eff5,#fff8efcb 48%,#fff8ef75 100%)}}
