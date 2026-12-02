@@ -321,3 +321,42 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .fleet-suv-cutout{height:100%;width:100%;max-width:600px;min-height:0;aspect-ratio:auto}
 .fleet-suv-cutout>img{width:auto;height:100%;max-height:100%;max-width:100%;aspect-ratio:3840/3240;object-fit:contain}
 @media(max-width:680px){.fleet-suv-cutout{width:100%;max-width:380px}.fleet-editorial-stage{padding:14px 0}}
+
+
+/* Photo-led service cards and searchable India destination catalogue. */
+.home .service-photo-card{padding:0;min-height:0;overflow:hidden;border-radius:15px;display:flex;flex-direction:column;background:#fffaf1;border:1px solid #d9c5a4;box-shadow:0 5px 18px #183c2c09;transition:transform .2s,box-shadow .2s}
+.home .service-photo-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #183c2c19;background:#fffaf1}
+.service-card-photo{position:relative;width:100%;aspect-ratio:1.65;overflow:hidden;background:#e7ddc8}
+.service-card-photo>img,.destination-photo>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .35s}
+.service-photo-card:hover .service-card-photo>img,.destination-card:hover .destination-photo>img{transform:scale(1.035)}
+.service-card-body{padding:17px 15px 19px;display:flex;flex-direction:column;align-items:flex-start;flex:1;background:linear-gradient(140deg,#06372a,#124a37)}
+.home .service-photo-card .service-card-body>svg{color:#e4b77a;flex:none}
+.home .service-photo-card .service-card-body h3{color:#fff9ed;font:700 19px/1.2 Georgia,serif;margin:9px 0 7px}
+.home .service-photo-card .service-card-body p{color:#e3e8dd;font-size:12px;line-height:1.5;margin:0 0 14px}
+.home .service-photo-card .service-card-body b{display:inline-flex;color:#153a2a;background:#f6e2bf;border-radius:30px;padding:8px 14px;margin-top:auto;font-size:11px}
+.destination-section,.ziyarat-section{padding-top:40px;padding-bottom:34px;scroll-margin-top:24px}
+.destination-section>h2,.ziyarat-section>h2{margin:8px 0 12px}.destination-section>.muted,.ziyarat-section>.muted{max-width:800px;line-height:1.55;margin-bottom:24px}
+.destination-controls{display:grid;gap:12px;margin:22px 0 12px}
+.destination-search{display:grid;gap:6px;max-width:460px;color:#244839;font-size:12px;font-weight:700}
+.destination-search input{width:100%;min-width:0;padding:12px 15px;border:1px solid #d8c5a5;border-radius:10px;background:#fffdf7;color:#123b2c;font-size:16px}
+.destination-filters{display:flex;flex-wrap:wrap;gap:8px}
+.destination-filters button{border:1px solid #cdb590;border-radius:40px;background:#fffbf2;color:#184334;padding:9px 15px;font-size:12px;cursor:pointer;min-height:38px;font-weight:600}
+.destination-filters button[aria-pressed=true]{color:#fff9ee;background:#07382b;border-color:#07382b}
+.destination-filters button:focus-visible,.destination-card:focus-visible,.destination-more:focus-visible{outline:2px solid #b46e32;outline-offset:3px}
+.destination-count{color:#667264;font-size:12px;margin:15px 0}
+.destination-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.destination-card{display:flex;flex-direction:column;min-width:0;border:1px solid #ddc8aa;background:#fffdf7;border-radius:14px;overflow:hidden;box-shadow:0 5px 15px #173b2b0a;transition:transform .2s,box-shadow .2s}
+.destination-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #173b2b1a}
+.destination-photo,.destination-placeholder{position:relative;aspect-ratio:1.55;overflow:hidden;background:#e9deca}
+.destination-image-label{position:absolute;bottom:8px;right:8px;background:#102c24dc;color:#fff5df;border-radius:5px;padding:3px 6px;font-size:9px}
+.destination-photo .photo-placeholder,.service-card-photo .photo-placeholder{min-height:100%;display:grid;place-content:center;text-align:center}
+.destination-placeholder{display:grid;place-content:center;justify-items:center;gap:7px;background:radial-gradient(ellipse,#fdf5e6,#e6d8bc);color:#9b6c38}
+.destination-placeholder span{font-size:10px;letter-spacing:.12em}
+.destination-info{padding:14px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex:1}
+.destination-info>div{min-width:0}.destination-info>svg{flex:none;color:#b3743b}
+.destination-info small{color:#a06732;font-size:10px;font-weight:700}.destination-info h3{font:600 21px/1.2 Georgia,serif;color:#0b3a2c;overflow-wrap:anywhere;margin:5px 0 7px}
+.destination-info span{font-size:11px;color:#667264}.destination-more{display:flex;margin:22px auto 0;cursor:pointer}
+.ziyarat-section{border-top:1px solid #dfd0bc}.ziyarat-section .destination-card{border-color:#cfb894}
+@media(max-width:1100px){.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.home .agency-services{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.destination-grid,.home .agency-services{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.destination-section,.ziyarat-section{padding-top:26px;padding-bottom:24px}.destination-filters{gap:6px}.destination-filters button{padding:8px 11px;font-size:11px;min-height:40px}.destination-info{padding:10px;gap:5px}.destination-info h3{font-size:17px}.destination-info small{font-size:9px}.destination-info span{font-size:10px}.destination-info>svg{width:17px;height:17px}.service-card-body{padding:13px 10px}.home .service-photo-card .service-card-body h3{font-size:17px}.home .service-photo-card .service-card-body p{font-size:11px}.home .service-photo-card .service-card-body b{padding:7px 10px}.destination-photo,.destination-placeholder{aspect-ratio:1.35}}
+@media(prefers-reduced-motion:reduce){.destination-card,.service-photo-card,.service-card-photo>img,.destination-photo>img{transition:none!important}}
