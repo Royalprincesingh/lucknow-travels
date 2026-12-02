@@ -44,3 +44,6 @@ Extract the supplied lucknow-travels-4k-assets.zip into the repository root. It 
 
 ## Approved daytime green and cream theme
 The current landing page uses a forest-green navbar, ivory booking card, copper buttons and a daytime SUV photograph. Extract lucknow-heritage-4k-assets.zip at the repository root to install public/assets/heritage-day.webp (3840x2160 upscaled) and the matching vehicle images. The layout, logo, decorative architecture outline, icons, text, stats strip and form are rendered in React, SVG and CSS, not baked into a screenshot. All public inner pages share the new palette. Business ratings, years of service and phone numbers require operator verification. Existing enquiry API and admin data are unchanged.
+
+## Direct WhatsApp enquiries (current public flow)
+Car rental and ticket forms prepare a formatted enquiry and open https://wa.me/919415003747 without an API request. The customer must press Send in WhatsApp. Set NEXT_PUBLIC_WHATSAPP to the correct active business WhatsApp number if different; the visiting-card primary number is the default. Public form submissions are no longer saved automatically to the local enquiries store. Existing admin records and APIs are retained. No ticket is issued or reservation confirmed automatically.
