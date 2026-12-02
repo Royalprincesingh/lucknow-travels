@@ -310,9 +310,14 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .fleet-refined-card .lux-specs svg{color:#a86a2d;flex:none}
 .fleet-refined-card .fleet-card-actions>a{flex:1;min-width:0;padding-inline:10px;font-size:12px}
 .fleet-form-link{display:inline-block;margin-top:13px;font-size:12px}
-.lux-about-photo{overflow:hidden}.lux-about-photo>img{object-fit:contain;max-width:100%;height:auto}
+.fleet-vehicle-detail .lux-about-photo{overflow:hidden}.fleet-vehicle-detail .lux-about-photo>img{object-fit:contain;max-width:100%;height:100%}
 .service-backdrop-fleet .service-backdrop-photo{display:flex;align-items:center;justify-content:center;padding:16px;min-height:0}
 .service-backdrop-fleet .service-backdrop-photo>img{width:100%;height:100%;max-height:100%;min-height:0;object-fit:contain;mask-image:none;border-radius:14px}
 @media(max-width:1000px){.fleet-editorial-inner{width:calc(100% - 52px);min-height:380px;gap:24px}.fleet-editorial-stage{height:340px}.fleet-refined-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.fleet-editorial-inner{width:calc(100% - 32px);display:flex;flex-direction:column;align-items:stretch;gap:4px;min-height:0;padding:24px 0 14px}.fleet-editorial-copy .lux-breadcrumb{margin-bottom:15px}.fleet-editorial-copy h1{font-size:clamp(37px,9vw,49px);margin-bottom:12px}.fleet-editorial-copy>p:not(.lux-breadcrumb):not(.lux-kicker){font-size:14px;margin-bottom:16px}.fleet-editorial-meta{margin-top:15px;gap:10px}.fleet-editorial-stage{height:clamp(230px,66vw,320px)}.fleet-stage-ring{width:66%}.fleet-stage-ring-inner{width:58%}.fleet-suv-cutout{width:min(94%,380px)}.fleet-stage-caption{top:2%;left:2%}.fleet-stage-caption span{font-size:8px}.fleet-stage-caption b{font-size:14px}.fleet-stage-tag{bottom:2%;right:0;padding:7px 10px;font-size:12px}.fleet-collection-section{padding-top:24px}.fleet-filter-bar{display:block;margin-bottom:14px}.fleet-filter-bar .lux-filter{flex-wrap:wrap;gap:6px}.fleet-filter-bar .lux-filter button{padding:8px 11px;font-size:12px}.fleet-result-count{display:block;margin-top:10px}.fleet-refined-grid{grid-template-columns:minmax(0,1fr);gap:14px}.fleet-refined-card .lux-card-content{padding:16px}.fleet-refined-card .lux-card-content h3{font-size:25px}.fleet-refined-card .fleet-card-actions>a{min-height:44px}.service-backdrop-fleet .service-backdrop-photo{padding:5px}}
 @media(prefers-reduced-motion:reduce){.fleet-primary,.fleet-secondary,.fleet-wa-button,.fleet-refined-card,.fleet-refined-card .lux-car-photo>img{transition:none}}
+
+/* Bound the entire SUV image to the available stage, including narrow screens. */
+.fleet-suv-cutout{height:100%;width:100%;max-width:600px;min-height:0;aspect-ratio:auto}
+.fleet-suv-cutout>img{width:auto;height:100%;max-height:100%;max-width:100%;aspect-ratio:3840/3240;object-fit:contain}
+@media(max-width:680px){.fleet-suv-cutout{width:100%;max-width:380px}.fleet-editorial-stage{padding:14px 0}}
