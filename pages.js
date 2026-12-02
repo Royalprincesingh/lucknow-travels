@@ -1,2 +1,0 @@
-const menu=document.querySelector('.menu'),nav=document.querySelector('#navlinks');menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))};document.querySelectorAll('[data-listing]').forEach(a=>{a.href=window.TRAVEL_CONFIG.listing;a.target='_blank';a.rel='noopener'});
-document.querySelectorAll('img[src$=".webp"]').forEach(img=>{const fallback=()=>{img.onerror=null;img.src=img.getAttribute('src').replace(/\.webp$/,'.svg')};img.onerror=fallback;if(img.complete&&!img.naturalWidth)fallback()});
