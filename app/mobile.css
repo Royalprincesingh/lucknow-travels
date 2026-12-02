@@ -1,0 +1,56 @@
+/* Mobile-only refinements; desktop appearance is preserved. */
+.mobile-hero-photo,.mobile-quick-services,.mobile-travel-nav,.mobile-menu-icon{display:none}
+@media(max-width:680px){
+ .luxury-header .luxury-nav{width:calc(100% - 28px);min-height:68px;gap:10px}
+ .luxury-header .luxury-brand{width:min(210px,58vw);max-width:none;flex-shrink:1}
+ .luxury-header .luxury-brand>span{font-size:clamp(16px,4.5vw,21px)}
+ .luxury-header .luxury-brand small{font-size:clamp(6px,1.65vw,8px)}
+ .luxury-header .luxury-menu{display:grid;place-items:center;flex:none;width:42px;height:42px;padding:0;border-color:#d9b47b}
+ .desktop-menu-label{display:none}.mobile-menu-icon{display:block}
+ .luxury-header .luxury-chat{width:42px;height:42px;flex:none}
+ .luxury-navlinks.open{max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
+ .heritage-hero .luxury-hero-grid{width:calc(100% - 32px);padding:22px 0 24px;gap:16px}
+ .heritage-hero .heritage-copy{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:0}
+ .heritage-hero .luxury-location{align-self:flex-start;font-size:11px;padding:5px 9px}
+ .heritage-hero .heritage-copy h1{font-size:clamp(29px,7.6vw,46px);line-height:1.08;margin:13px 0 10px;letter-spacing:-.045em}
+ .heritage-copy-rule{width:104px;margin:0 0 11px}
+ .heritage-hero .heritage-copy>p:not(.heritage-motto){max-width:100%;font-size:14px;line-height:1.48;margin:0 0 13px}
+ .heritage-hero .shared-heritage-photo{display:none}
+ .heritage-hero .shared-heritage-shade{background:linear-gradient(150deg,#fff8ef,#faf1e4)}
+ .heritage-hero .botanical-canopy{top:-27px;left:-58px;width:94px;opacity:.8}
+ .heritage-hero .botanical-garden{top:200px;bottom:auto;left:-52px;width:100px;opacity:.95}
+ .mobile-hero-photo{position:relative;display:block;aspect-ratio:16/9;margin:0 0 12px;border-radius:15px;overflow:hidden;background:#ede4d3;border:1px solid #cfb58c55}
+ .mobile-hero-photo>img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;filter:none;opacity:1}
+ .mobile-hero-photo .photo-placeholder{min-height:100%;display:grid;place-content:center}
+ .heritage-hero .heritage-service-links{display:none}
+ .mobile-quick-services{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin-bottom:13px}
+ .mobile-quick-services>a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:64px;padding:7px 2px;border:1px solid #d9c9af;border-radius:10px;background:#fffaf2;color:#143f30;font-size:11px;font-weight:700;text-align:center}
+ .mobile-quick-services>a>svg{color:#ac682f;flex:none}
+ .heritage-copy-actions{gap:8px 12px;justify-content:space-between}
+ .heritage-hero .heritage-copy-actions .luxury-outline{min-height:43px;font-size:16px;padding:6px 9px 6px 16px;gap:10px}
+ .heritage-services-link{font-size:12px;gap:4px}
+ .heritage-hero .heritage-copy .heritage-motto{font-size:13px;margin-top:10px}
+ .heritage-hero .luxury-booking-wrap{width:100%;min-width:0}
+ .heritage-hero .luxury-booking{padding:18px 15px;border-radius:18px}
+ .heritage-hero .luxury-booking h2{font-size:27px;white-space:normal}
+ .heritage-hero .luxury-subtitle{margin-bottom:16px}
+ .heritage-hero .luxury-form{gap:10px}
+ .heritage-hero .luxury-field{min-height:54px}
+ .luxury-booking input,.luxury-booking select,.luxury-dialog input,.luxury-dialog select{font-size:16px;min-width:0}
+ .luxury-booking,.ticket-enquiry{scroll-margin-top:14px}
+ .luxury-dialog{max-height:calc(100dvh - 24px);padding:18px}
+ .dialog-form .luxury-gold-button,.ticket-fields .luxury-gold-button{min-height:48px;font-size:16px}
+ .mobile-travel-nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;background:#06372a;color:#fff8e7;border-top:1px solid #d4a66b;box-shadow:0 -5px 24px #17372a26;padding:7px 8px calc(7px + env(safe-area-inset-bottom,0px));gap:3px}
+ .mobile-travel-nav>a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;min-width:0;border-radius:9px;font-size:10px;line-height:1.2;font-weight:600}
+ .mobile-travel-nav>a>svg{color:#e7ba83}
+ .mobile-travel-nav>a[aria-current=page]{background:#ffffff13}
+ .mobile-travel-nav .mobile-book-action{background:#f0dfbd;color:#173e2f}
+ .mobile-travel-nav .mobile-book-action>svg{color:#a75d27}
+ body:has(.mobile-travel-nav){padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+ .home .floating{display:none}
+ .lux-inner .lux-contact-grid,.lux-inner .lux-about-grid,.lux-inner .lux-airport-grid{grid-template-columns:minmax(0,1fr)}
+ .lux-inner .lux-fleet-card,.lux-inner .lux-option,.ticket-enquiry{min-width:0}
+ .ticket-fields{grid-template-columns:minmax(0,1fr)}
+ .luxury-header a:focus-visible,.mobile-travel-nav a:focus-visible{outline:2px solid #e6b980;outline-offset:2px}
+}
+@media(max-width:350px){.luxury-header .luxury-nav{gap:6px}.luxury-header .luxury-brand{width:54vw}.luxury-header .luxury-menu,.luxury-header .luxury-chat{width:36px;height:36px}.mobile-quick-services>a{font-size:10px}.heritage-copy-actions{justify-content:flex-start}}
