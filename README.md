@@ -35,3 +35,6 @@ Use HTTPS reverse proxy and set SECURE_COOKIES=1 in production. Set TRUST_PROXY=
 
 ## Scope
 Native Next.js enquiry workflow and operator status dashboard. Full fleet CMS, driver dispatch, payments and pricing management are not implemented. Production build, browser testing and deployment must be verified before launch.
+
+## Selected black-and-gold landing design
+The landing page uses independently coded React navigation, SVG logo/icons, serif typography, CSS gradients, glass booking panel, two-step enquiry form and an illustrative photographic scene. The photo contains no interface elements. A low-resolution photographic SVG preview is committed. For full quality, extract the supplied luxury hero assets ZIP into the project root, so the file is public/assets/luxury-hero.webp. Set NEXT_PUBLIC_PHONE and NEXT_PUBLIC_WHATSAPP to verified business numbers and rebuild. Reference mockup customer ratings, service years and support hours are not treated as verified facts; the feature strip uses neutral copy instead. Browser comparison and end-to-end testing remain necessary.
