@@ -248,3 +248,17 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .service-backdrop-contact .service-backdrop-art{color:#60816a}
 .service-backdrop-privacy{background:linear-gradient(105deg,#fffaf1 18%,#f0eadb 53%,#d9dfce)}
 @media(max-width:680px){.service-themed-hero{min-height:0}.service-themed-hero .lux-inner-copy{width:calc(100% - 40px);padding:30px 0 160px}.service-themed-hero .lux-inner-copy>h1{max-width:100%;font-size:clamp(32px,8.5vw,48px)}.service-themed-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:100%;font-size:14px}.service-backdrop-art,.service-backdrop-photo{width:72%;height:155px;right:3%;bottom:0;top:auto}.service-backdrop-orbit{width:76%;top:auto;bottom:-40%}.service-backdrop-label{bottom:3%;font-size:8px}.service-backdrop-grid{inset:50% 0 0 0}}
+
+
+/* Native date and accessible time selection, without stacked placeholder text. */
+.booking-time-field{cursor:pointer;position:relative}
+.booking-time-field .heritage-field-text{position:static}
+.booking-time-field .booking-time-select{appearance:none;-webkit-appearance:none;position:static;min-height:26px;width:100%;padding:3px 24px 0 0;border:0;background:transparent;color:#181e18;font:400 14px/1.3 Arial,sans-serif;cursor:pointer;outline:none}
+.booking-time-field .booking-time-select.empty{color:#686b64}
+.booking-time-field .booking-time-select option{color:#181e18;background:#fffdf8}
+.booking-time-field .booking-select-arrow{position:absolute;right:14px;top:50%;transform:translateY(-50%);pointer-events:none;color:#303a31}
+.booking-date-field{cursor:pointer}
+.booking-date-field input[type=date]{cursor:pointer;min-height:26px}
+.booking-date-field:focus-within input.empty,.booking-date-field:focus-within input.empty::-webkit-datetime-edit{color:#181e18}
+.booking-date-field:focus-within .field-placeholder{display:none}
+@media(max-width:680px){.booking-time-field .booking-time-select,.booking-date-field input[type=date]{font-size:16px;min-height:30px}}
