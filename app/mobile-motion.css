@@ -1,0 +1,50 @@
+/* Mobile-only progressive motion: no hidden initial content, no layout animation. */
+@media (max-width:680px) and (prefers-reduced-motion:no-preference){
+  @keyframes ltReveal {
+    from{opacity:.72;translate:0 13px}
+    to{opacity:1;translate:0 0}
+  }
+  @keyframes ltHeroText {
+    from{opacity:.78;translate:0 9px}
+    to{opacity:1;translate:0 0}
+  }
+  @keyframes ltMenuIn{
+    from{opacity:.65;transform:translateY(-7px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+  @keyframes ltPhotoIn{
+    from{transform:scale(1.035)}
+    to{transform:scale(1)}
+  }
+  @keyframes ltExpandIn{
+    from{opacity:.8;translate:0 6px}
+    to{opacity:1;translate:0 0}
+  }
+  .lt-mobile-reveal{animation:ltReveal .42s cubic-bezier(.22,.72,.25,1) both}
+  .lt-mobile-reveal:nth-child(even){animation-delay:55ms}
+  .lt-mobile-reveal:focus-within{animation:none}
+  .heritage-copy>h1,.service-themed-hero .lux-inner-copy>h1,
+  .heritage-copy>.luxury-location{animation:ltHeroText .48s ease-out both}
+  .mobile-hero-photo.lt-mobile-reveal>img,
+  .destination-card.lt-mobile-reveal .destination-photo>img,
+  .service-photo-card.lt-mobile-reveal .service-card-photo>img,
+  .experience-route.lt-mobile-reveal .experience-route-photo>img{
+    animation:ltPhotoIn .65s ease-out both
+  }
+  .mobile-hero-photo{overflow:hidden}
+  .luxury-header .luxury-navlinks.open{animation:ltMenuIn .22s ease-out both}
+  .destination-expand[open]>.destination-expand-content{animation:ltExpandIn .25s ease-out both}
+  .experience-faq details[open]>p{animation:ltExpandIn .2s ease-out both}
+  .mobile-travel-nav>a,.mobile-quick-services>a,.luxury-header .luxury-menu,
+  .luxury-gold-button,.vacation-primary,.vacation-secondary,.fleet-primary,
+  .fleet-wa-button,.destination-more,.destination-filters button{
+    transition:transform .14s ease-out,background-color .18s ease-out,box-shadow .18s ease-out;
+    -webkit-tap-highlight-color:transparent
+  }
+  .mobile-travel-nav>a:active,.mobile-quick-services>a:active,.luxury-header .luxury-menu:active,
+  .luxury-gold-button:active,.vacation-primary:active,.vacation-secondary:active,
+  .fleet-primary:active,.fleet-wa-button:active,.destination-more:active,.destination-filters button:active{
+    transform:scale(.97)
+  }
+  .mobile-travel-nav>a[aria-current=page]>svg{filter:drop-shadow(0 1px 3px #e7ba8366)}
+}
