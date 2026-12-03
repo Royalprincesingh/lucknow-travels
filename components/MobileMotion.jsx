@@ -6,14 +6,14 @@ const targets=[
   '.mobile-hero-photo','.mobile-quick-services>a',
   '.home .fleetcard','.home .service-photo-card',
   '.destination-card','.fleet-refined-card','.lux-fleet-card',
-  '.experience-editorial','.experience-options>article','.experience-route',
+  '.experience-editorial','.experience-options>article','.experience-route','.tour-itinerary-card',
   '.experience-checklist','.experience-faq','.lux-option','.lux-steps>article',
   '.lux-gallery-tile','.vacation-cta','.heritage-strip .luxury-stat'
 ].join(',');
 const cardTargets=[
   '.mobile-quick-services>a','.home .fleetcard','.home .service-photo-card',
   '.destination-card','.fleet-refined-card','.lux-fleet-card','.experience-options>article',
-  '.experience-route','.lux-option','.lux-steps>article','.lux-gallery-tile',
+  '.experience-route','.tour-itinerary-card','.lux-option','.lux-steps>article','.lux-gallery-tile',
   '.heritage-strip .luxury-stat'
 ].join(',');
 
