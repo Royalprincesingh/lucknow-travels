@@ -520,3 +520,48 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .experience-options .lux-textlink{font-size:11px;min-height:38px;display:flex;align-items:center}
 }
 @media(prefers-reduced-motion:reduce){.experience-route{transition:none}}
+
+
+/* Travel experience polish; preserves approved hero and shared footer. */
+.destination-has-photo .destination-photo{aspect-ratio:1.25;isolation:isolate}
+.destination-has-photo .destination-photo:after{content:"";position:absolute;inset:25% 0 0;z-index:1;background:linear-gradient(transparent,#06291feb);pointer-events:none}
+.destination-photo-title{position:absolute;bottom:13px;left:13px;right:13px;z-index:2;color:#fff8e8}
+.destination-photo-title small{display:block;color:#f5cf94;font-size:10px;font-weight:700;line-height:1.3;margin-bottom:5px}
+.destination-photo-title h3{font:600 clamp(17px,1.7vw,25px)/1.12 Georgia,serif;color:#fff8e8!important;margin:0;overflow-wrap:anywhere}
+.destination-has-photo .destination-image-label{z-index:3;top:8px;right:8px;bottom:auto}
+.destination-info{min-height:60px}
+.destination-trip-note{margin:0 0 5px;font-size:11px;line-height:1.35;color:#715b42}
+.destination-info span{font-weight:600;color:#215342}
+.fleet-compare{border:1px solid #dac7a6;background:#fffbf2;border-radius:14px;margin:0 0 20px;overflow:hidden}
+.fleet-compare>summary{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;color:#123f30;cursor:pointer;padding:16px;list-style:none}
+.fleet-compare>summary::-webkit-details-marker{display:none}
+.fleet-compare[open]>summary>svg{transform:rotate(180deg)}
+.fleet-compare-scroll{overflow-x:auto;margin:0 14px;max-width:100%}
+.fleet-compare table{border-collapse:collapse;width:100%;min-width:550px;text-align:left;font-size:13px}
+.fleet-compare th,.fleet-compare td{padding:12px 10px;border-bottom:1px solid #e5d8c4;vertical-align:top}
+.fleet-compare thead th{color:#fff8e8;background:#124434}
+.fleet-compare tbody a{text-decoration:underline;text-underline-offset:3px}
+.fleet-compare>p{padding:10px 16px;font-size:12px;color:#59665b}
+.fleet-swipe-hint{display:none}
+.booking-progress{display:flex;gap:6px;margin:12px 0 16px;font-size:11px;font-weight:700}
+.booking-progress>span{flex:1;display:block;text-align:center;padding:8px 4px;border-radius:8px;background:#eee5d6;color:#665b4b}
+.booking-progress>.booking-step-current{background:#123f30;color:#fff8e8}
+.booking-edit-link{border:0;background:none;color:#8b4b25;text-align:left;font-size:13px;font-weight:700;padding:10px 0;cursor:pointer}
+.ticket-wizard{display:block}
+.ticket-step-route,.ticket-step-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ticket-step-route[hidden],.ticket-step-contact[hidden]{display:none!important}
+.ticket-step-route>.luxury-gold-button,.ticket-step-contact>.luxury-gold-button,.ticket-step-contact>.booking-edit-link,.ticket-step-contact>.whatsapp-handoff-note{grid-column:1/-1}
+.ticket-wizard input,.ticket-wizard select{min-width:0;width:100%;box-sizing:border-box}
+@media(max-width:680px){
+ .destination-has-photo .destination-photo{aspect-ratio:1.05}
+ .destination-photo-title{bottom:10px;left:10px;right:10px}
+ .destination-photo-title h3{font-size:18px}
+ .destination-photo-title small{font-size:9px}
+ .destination-info{min-height:50px}
+ .destination-trip-note{font-size:10px}
+ .fleet-swipe-hint{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#845329;font-weight:700;margin:12px 0}
+ .lux-fleet-grid.fleet-refined-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(86%,340px);gap:13px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 3px 14px;overscroll-behavior-inline:contain}
+ .fleet-refined-grid>.fleet-refined-card{scroll-snap-align:start;min-width:0}
+ .ticket-step-route,.ticket-step-contact{grid-template-columns:minmax(0,1fr);gap:12px}
+ .mobile-travel-nav>a[aria-current=page]{box-shadow:inset 0 2px 0 #e7ba83;background:#ffffff17}
+}
