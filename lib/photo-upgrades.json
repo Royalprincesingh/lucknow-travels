@@ -1,4 +1,93 @@
 {
-  "destinations": {},
-  "responsive": {}
+  "destinations": {
+    "Udaipur|Rajasthan": "udaipur",
+    "Goa|Goa": "goa",
+    "Manali|Himachal Pradesh": "manali",
+    "Srinagar|Jammu & Kashmir": "srinagar",
+    "Rishikesh|Uttarakhand": "rishikesh",
+    "Charminar|Hyderabad, Telangana": "charminar",
+    "Jama Masjid|Delhi": "jama-masjid-delhi"
+  },
+  "responsive": {
+    "destinations/ajmer-sharif": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/nizamuddin": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/bareilly-sharif": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/kichhauchha": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/dewa-sharif": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/haji-ali": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/salim-chishti": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/deoband": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/udaipur": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/goa": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/manali": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/srinagar": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/rishikesh": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/charminar": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/jama-masjid-delhi": [
+      640,
+      1280,
+      3840
+    ],
+    "experiences/car-interior": [
+      640,
+      1280,
+      3840
+    ]
+  }
 }
