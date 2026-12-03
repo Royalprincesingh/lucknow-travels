@@ -4,7 +4,8 @@ const filters=['All','Uttar Pradesh','North','West','Central','East','South','No
 function matches(d,filter){return filter==='All'||d.region===filter||d.category===filter||d.state.includes(filter)}
 // Mix both categories within each photo tier, preserving their original order.
 function mixedOrder(items){const result=[];for(const hasPhoto of [true,false]){const tier=items.filter(d=>Boolean(d.image)===hasPhoto);const general=tier.filter(d=>d.category!=='Ziyarat & Islamic Heritage');const spiritual=tier.filter(d=>d.category==='Ziyarat & Islamic Heritage');for(let i=0;i<Math.max(general.length,spiritual.length);i++){if(general[i])result.push(general[i]);if(spiritual[i])result.push(spiritual[i]);}}return result;}
-const orderedDestinations=mixedOrder(destinations);
+// Only publish destinations with an assigned photograph or illustration.
+const orderedDestinations=mixedOrder(destinations.filter(d=>Boolean(d.image)));
 const lucknowTour={name:'Lucknow City Tour',state:'Uttar Pradesh',region:'North',category:'Explore India',photoPath:'heritage-day'};
 function destinationHref(d,packageMode){if(packageMode)return whatsappTools.whatsappLink('Hello Lucknow Travels, I would like a customised tour package for '+d.name+', '+d.state+'. Please share itinerary, available travel dates, transport, accommodation options and total fare.',process.env.NEXT_PUBLIC_WHATSAPP);if(d.region==='Islands')return whatsappTools.whatsappLink('Hello Lucknow Travels, please share travel package and transport options for '+d.name+', '+d.state+'.',process.env.NEXT_PUBLIC_WHATSAPP);return '/?'+new URLSearchParams({trip:'Round trip',pickup:'Lucknow',drop:d.name+', '+d.state}).toString()+'#booking';}
 const BATCH_SIZE=12;
