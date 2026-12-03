@@ -360,3 +360,20 @@ body{background:var(--paper);color:var(--heritage-ink)}
 @media(max-width:1100px){.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.home .agency-services{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){.destination-grid,.home .agency-services{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.destination-section,.ziyarat-section{padding-top:26px;padding-bottom:24px}.destination-filters{gap:6px}.destination-filters button{padding:8px 11px;font-size:11px;min-height:40px}.destination-info{padding:10px;gap:5px}.destination-info h3{font-size:17px}.destination-info small{font-size:9px}.destination-info span{font-size:10px}.destination-info>svg{width:17px;height:17px}.service-card-body{padding:13px 10px}.home .service-photo-card .service-card-body h3{font-size:17px}.home .service-photo-card .service-card-body p{font-size:11px}.home .service-photo-card .service-card-body b{padding:7px 10px}.destination-photo,.destination-placeholder{aspect-ratio:1.35}}
 @media(prefers-reduced-motion:reduce){.destination-card,.service-photo-card,.service-card-photo>img,.destination-photo>img{transition:none!important}}
+
+
+/* Railway panoramic banner: real DOM text and working enquiry anchor. */
+.ticket-hero.railway-photo-hero{min-height:clamp(320px,25vw,450px);background-color:#12372c;background-image:linear-gradient(90deg,rgba(3,28,19,.96) 0%,rgba(3,28,19,.82) 26%,rgba(3,28,19,.46) 48%,rgba(3,28,19,.02) 78%),url('/assets/headers/railway-reservation.webp'),url('/assets/services/train.webp');background-size:cover,cover,cover;background-position:center,center 55%,center;overflow:hidden;border-bottom:1px solid #b98b51}
+.railway-photo-hero .lux-inner-copy{padding:36px 0 40px}
+.railway-photo-hero .lux-inner-copy>h1{color:#fff8e8;max-width:58%;font-size:clamp(37px,3.7vw,63px);line-height:1.04;text-shadow:0 2px 12px #0003;margin-bottom:14px}
+.railway-photo-hero .lux-inner-copy>.lux-breadcrumb{color:#eee8d8;margin-bottom:19px}
+.railway-photo-hero .lux-inner-copy>.lux-kicker{color:#efbb72;margin-bottom:10px}
+.railway-photo-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){color:#f4eee2;max-width:min(500px,49%);line-height:1.5;margin-bottom:20px}
+.railway-photo-hero .luxury-outline{background:#fff8e8;color:#103b2d;border:1px solid #d8ae69;box-shadow:0 4px 15px #0002}
+.railway-photo-hero .luxury-outline:hover{background:#eddbb7}
+#ticket-enquiry{scroll-margin-top:20px}
+@media(max-width:680px){.ticket-hero.railway-photo-hero{min-height:0;background-image:linear-gradient(180deg,rgba(3,28,19,.98) 0%,rgba(3,28,19,.89) 36%,rgba(3,28,19,.55) 61%,rgba(3,28,19,0) 100%),url('/assets/headers/railway-reservation.webp'),url('/assets/services/train.webp');background-position:center,65% center,center}
+.railway-photo-hero .lux-inner-copy{padding:24px 0 150px;width:calc(100% - 36px)}
+.railway-photo-hero .lux-inner-copy>h1{max-width:100%;font-size:clamp(32px,8.8vw,45px)}
+.railway-photo-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:100%;font-size:14px}
+.railway-photo-hero .luxury-outline{font-size:15px;padding:10px 18px}}
