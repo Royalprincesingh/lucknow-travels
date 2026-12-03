@@ -425,3 +425,18 @@ body{background:var(--paper);color:var(--heritage-ink)}
  .service-themed-hero.panoramic-about,.service-themed-hero.panoramic-contact{background-position:center,82% center,center}
  .panoramic-contact .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:100%}
 }
+
+
+/* Native expansion works even before React hydration or with scripts disabled. */
+.destination-expand{display:block;min-width:0}
+.destination-expand>summary.destination-more{display:flex;align-items:center;justify-content:center;gap:10px;width:fit-content;max-width:100%;min-height:44px;margin:22px auto;padding:11px 19px;list-style:none;cursor:pointer;position:relative;z-index:1;pointer-events:auto;text-align:center}
+.destination-expand>summary::-webkit-details-marker{display:none}
+.destination-expand>summary::marker{content:''}
+.destination-expand>summary .destination-expand-closed{display:block}
+.destination-expand>summary .destination-expand-open{display:none}
+.destination-expand>summary small{display:block;font-size:10px;font-weight:400;margin-top:3px}
+.destination-expand[open]>summary .destination-expand-closed{display:none}
+.destination-expand[open]>summary .destination-expand-open{display:block}
+.destination-expand[open]>summary>svg{transform:rotate(180deg)}
+.destination-expand-content{min-width:0}
+.destination-expand:not([open])>.destination-expand-content{display:none}
