@@ -443,13 +443,13 @@ body{background:var(--paper);color:var(--heritage-ink)}
 
 
 /* Photo-led pre-footer vacation banner; copy and actions are live DOM content. */
-.home .vacation-cta-section{padding-top:30px;padding-bottom:46px}
+.vacation-cta-section{padding-top:30px;padding-bottom:46px}
 .vacation-cta{position:relative;isolation:isolate;display:flex;align-items:center;overflow:hidden;min-height:clamp(240px,19vw,320px);border-radius:20px;border:1px solid #c9a16a;background:#06382e;color:#fff8e8}
 .vacation-cta::before{content:'';position:absolute;inset:0;z-index:-2;background-image:url('/assets/headers/vacation-cta.webp'),url('/assets/services/tours.webp');background-position:right center,right center;background-size:72% auto,72% auto;background-repeat:no-repeat}
 .vacation-cta::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#06382e 0%,#06382e 25%,#06382ef2 35%,#06382e85 48%,#06382e12 64%,transparent 78%);pointer-events:none}
 .vacation-cta-copy{width:100%;max-width:660px;padding:28px clamp(24px,3.8vw,56px)}
-.home .vacation-cta-copy>.eyebrow{color:#efc381;font-size:11px;letter-spacing:.18em;margin:0 0 9px}
-.home .vacation-cta-copy>h2{color:#fff8e8;font-size:clamp(33px,3.3vw,56px);line-height:1.03;margin:0 0 12px;letter-spacing:-.025em}
+.vacation-cta-copy>.eyebrow{color:#efc381;font-size:11px;letter-spacing:.18em;margin:0 0 9px}
+.vacation-cta-copy>h2{color:#fff8e8;font-size:clamp(33px,3.3vw,56px);line-height:1.03;margin:0 0 12px;letter-spacing:-.025em}
 .vacation-cta-copy>p:not(.eyebrow){max-width:410px;color:#f2e9d7;font-size:14px;line-height:1.5;margin:0 0 20px}
 .vacation-cta-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .vacation-primary,.vacation-secondary{display:inline-flex;gap:9px;align-items:center;justify-content:center;min-height:44px;padding:11px 19px;border-radius:40px;font-size:13px;font-weight:700;line-height:1.2;transition:background .2s;color:#fff8e8}
@@ -458,5 +458,8 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .vacation-secondary{border:1px solid #f3e4c7a0;background:#07382b88}
 .vacation-secondary:hover{background:#245b43}
 .vacation-cta a:focus-visible{outline:2px solid #fff0bf;outline-offset:3px}
-@media(max-width:680px){.home .vacation-cta-section{padding-top:20px;padding-bottom:26px}.vacation-cta{border-radius:15px;min-height:0;align-items:flex-start}.vacation-cta::before{background-size:auto 63%,auto 63%;background-position:85% bottom,85% bottom}.vacation-cta::after{background:linear-gradient(180deg,#06382e 0%,#06382e 38%,#06382ee8 48%,#06382e55 66%,transparent 84%)}.vacation-cta-copy{max-width:none;padding:23px 18px 176px}.home .vacation-cta-copy>h2{font-size:clamp(30px,8vw,42px)}.vacation-cta-copy>p:not(.eyebrow){font-size:13px;margin-bottom:13px}.vacation-cta-actions{gap:7px}.vacation-primary,.vacation-secondary{padding:9px 12px;font-size:12px;min-height:42px}}
+@media(max-width:680px){.vacation-cta-section{padding-top:20px;padding-bottom:26px}.vacation-cta{border-radius:15px;min-height:0;align-items:flex-start}.vacation-cta::before{background-size:auto 63%,auto 63%;background-position:85% bottom,85% bottom}.vacation-cta::after{background:linear-gradient(180deg,#06382e 0%,#06382e 38%,#06382ee8 48%,#06382e55 66%,transparent 84%)}.vacation-cta-copy{max-width:none;padding:23px 18px 176px}.vacation-cta-copy>h2{font-size:clamp(30px,8vw,42px)}.vacation-cta-copy>p:not(.eyebrow){font-size:13px;margin-bottom:13px}.vacation-cta-actions{gap:7px}.vacation-primary,.vacation-secondary{padding:9px 12px;font-size:12px;min-height:42px}}
 @media(prefers-reduced-motion:reduce){.vacation-primary,.vacation-secondary{transition:none}}
+
+/* Shared placement outside individual page mains. */
+.vacation-cta-section{background:#faf5eb;color:#17382b}.vacation-cta-copy>h2{font-family:var(--lux-serif,Georgia,serif);font-weight:500}.vacation-cta-copy>.eyebrow{font-weight:700}
