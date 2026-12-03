@@ -414,3 +414,14 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .panoramic-service-hero .fleet-editorial-actions{gap:6px 12px}
 .panoramic-secondary{font-size:12px}
 }
+
+
+/* About and contact share the photographic hero design, with distinct scenes. */
+.panoramic-about{--panorama-photo:url('/assets/headers/about.webp');--panorama-fallback:url('/assets/heritage-day.webp')}
+.panoramic-contact{--panorama-photo:url('/assets/headers/contact.webp');--panorama-fallback:linear-gradient(115deg,#06372a,#245b43)}
+.panoramic-contact .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:min(520px,48%)}
+#about-story,#contact-offices{scroll-margin-top:20px}
+@media(max-width:680px){
+ .service-themed-hero.panoramic-about,.service-themed-hero.panoramic-contact{background-position:center,82% center,center}
+ .panoramic-contact .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:100%}
+}
