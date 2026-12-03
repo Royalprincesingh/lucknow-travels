@@ -10,6 +10,12 @@ const targets=[
   '.experience-checklist','.experience-faq','.lux-option','.lux-steps>article',
   '.lux-gallery-tile','.vacation-cta','.heritage-strip .luxury-stat'
 ].join(',');
+const cardTargets=[
+  '.mobile-quick-services>a','.home .fleetcard','.home .service-photo-card',
+  '.destination-card','.fleet-refined-card','.lux-fleet-card','.experience-options>article',
+  '.experience-route','.lux-option','.lux-steps>article','.lux-gallery-tile',
+  '.heritage-strip .luxury-stat'
+].join(',');
 
 // Progressive enhancement: nothing is hidden before JS loads.
 export default function MobileMotion(){
@@ -30,6 +36,7 @@ export default function MobileMotion(){
           io.unobserve(el);
           if(!el.isConnected||el.contains(document.activeElement))continue;
           el.classList.add('lt-mobile-reveal');
+          if(el.matches(cardTargets))el.classList.add('lt-mobile-card-in');
           marked.add(el);
         }
       },{threshold:0.08});
@@ -51,7 +58,7 @@ export default function MobileMotion(){
       mo.observe(document.body,{childList:true,subtree:true});
       stop=()=>{
         io.disconnect();mo.disconnect();
-        for(const el of marked)el.classList.remove('lt-mobile-reveal');
+        for(const el of marked)el.classList.remove('lt-mobile-reveal','lt-mobile-card-in');
         marked.clear();
       };
     }
