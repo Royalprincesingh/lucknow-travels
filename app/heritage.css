@@ -579,3 +579,5 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .tour-itinerary-copy .luxury-outline{font-size:13px;min-height:42px;padding:9px 12px}
 @media(max-width:950px){.tour-itinerary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.tour-itinerary-grid{grid-template-columns:minmax(0,1fr)}.tour-itinerary-image{aspect-ratio:1.8}.tour-itinerary-copy h3{font-size:23px}}
+
+.fleet-interior-feature{margin-top:22px}.fleet-interior-photo{position:relative;min-height:260px;overflow:hidden;background:#e9dbc3}.fleet-interior-photo>img{display:block;width:100%;height:100%;object-fit:cover}.fleet-interior-photo>span{position:absolute;bottom:12px;left:12px;background:#092d23df;color:#fff8e6;border-radius:6px;padding:5px 9px;font-size:10px}@media(max-width:680px){.fleet-interior-photo{min-height:0;aspect-ratio:16/9}.fleet-interior-feature{margin-top:15px}}
