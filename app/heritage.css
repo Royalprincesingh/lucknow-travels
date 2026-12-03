@@ -377,3 +377,40 @@ body{background:var(--paper);color:var(--heritage-ink)}
 .railway-photo-hero .lux-inner-copy>h1{max-width:100%;font-size:clamp(32px,8.8vw,45px)}
 .railway-photo-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:100%;font-size:14px}
 .railway-photo-hero .luxury-outline{font-size:15px;padding:10px 18px}}
+
+
+/* Dedicated photographic service banners, matching the railway hero without changing other pages.
+   The full-width assets are optional; installed service photographs act as immediate fallbacks. */
+.service-themed-hero.panoramic-service-hero{
+  --panorama-shade:linear-gradient(90deg,rgba(3,28,19,.97) 0%,rgba(3,28,19,.88) 23%,rgba(3,28,19,.54) 46%,rgba(3,28,19,.06) 77%);
+  min-height:clamp(320px,25vw,450px);position:relative;isolation:isolate;overflow:hidden;
+  background-color:#12372c;background-image:var(--panorama-shade),var(--panorama-photo),var(--panorama-fallback);
+  background-size:cover,cover,cover;background-repeat:no-repeat;background-position:center,right center,right center;border-bottom:1px solid #b98b51;
+}
+.panoramic-bus{--panorama-photo:url('/assets/headers/bus-booking.webp');--panorama-fallback:url('/assets/services/bus.webp')}
+.panoramic-air{--panorama-photo:url('/assets/headers/air-ticketing.webp');--panorama-fallback:url('/assets/services/flight.webp')}
+.panoramic-tours{--panorama-photo:url('/assets/headers/tour-packages.webp');--panorama-fallback:url('/assets/services/tours.webp')}
+.panoramic-fleet{--panorama-photo:url('/assets/headers/fleet.webp');--panorama-fallback:url('/assets/services/car.webp')}
+.panoramic-service-hero .lux-inner-copy{padding:36px 0 40px}
+.panoramic-service-hero .lux-inner-copy>h1{color:#fff8e8;max-width:58%;font-size:clamp(37px,3.7vw,63px);line-height:1.04;text-shadow:0 2px 12px #0003;margin-bottom:14px}
+.panoramic-service-hero .lux-inner-copy>.lux-breadcrumb{color:#eee8d8;margin-bottom:19px}
+.panoramic-service-hero .lux-inner-copy>.lux-breadcrumb a{color:inherit}
+.panoramic-service-hero .lux-inner-copy>.lux-kicker{color:#efbb72;margin-bottom:10px}
+.panoramic-service-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){color:#f4eee2;max-width:min(500px,49%);line-height:1.5;margin-bottom:20px}
+.panoramic-service-hero .luxury-outline{background:#fff8e8;color:#103b2d;border:1px solid #d8ae69;box-shadow:0 4px 15px #0002}
+.panoramic-service-hero .luxury-outline:hover{background:#eddbb7}
+.panoramic-secondary{display:inline-flex;align-items:center;gap:7px;color:#fff8e8;font-size:14px;font-weight:600;padding:10px 6px}
+.panoramic-secondary:hover{text-decoration:underline;text-underline-offset:4px}
+.panoramic-service-hero a:focus-visible{outline:2px solid #ffd68c;outline-offset:4px}
+@media(max-width:680px){
+.service-themed-hero.panoramic-service-hero{
+ --panorama-shade:linear-gradient(180deg,#031c13fa 0%,#031c13e8 34%,#031c1380 63%,#031c1305 100%);
+ min-height:0;background-position:center,78% center,78% center;
+}
+.panoramic-service-hero .lux-inner-copy{padding:24px 0 150px;width:calc(100% - 36px)}
+.panoramic-service-hero .lux-inner-copy>h1{max-width:100%;font-size:clamp(32px,8.8vw,45px)}
+.panoramic-service-hero .lux-inner-copy>p:not(.lux-breadcrumb):not(.lux-kicker){max-width:100%;font-size:14px}
+.panoramic-service-hero .luxury-outline{font-size:15px;padding:10px 18px}
+.panoramic-service-hero .fleet-editorial-actions{gap:6px 12px}
+.panoramic-secondary{font-size:12px}
+}
