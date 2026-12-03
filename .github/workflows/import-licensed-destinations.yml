@@ -1,0 +1,33 @@
+name: Import verified 4K destination photographs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-licensed-destinations.yml'
+permissions:
+  contents: write
+concurrency:
+  group: import-licensed-destinations
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Pillow>=11,<13'
+      - run: python scripts/import-licensed-destinations.py
+      - name: Commit only imported photographs and attribution manifest
+        run: |
+          git add lib/photo-upgrades.json public/assets/destinations/jodhpur*.webp public/assets/destinations/mysuru*.webp
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add licensed native-resolution Jodhpur and Mysuru photographs'
+          git push origin HEAD:main
