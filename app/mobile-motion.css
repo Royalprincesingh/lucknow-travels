@@ -48,3 +48,44 @@
   }
   .mobile-travel-nav>a[aria-current=page]>svg{filter:drop-shadow(0 1px 3px #e7ba8366)}
 }
+
+
+/* More visible, staggered card entrances for mobile browsing. */
+@media (max-width:680px) and (prefers-reduced-motion:no-preference){
+  @keyframes ltCardEntrance{
+    0%{opacity:.20;translate:0 34px;scale:.94}
+    70%{opacity:1;translate:0 -2px;scale:1.008}
+    100%{opacity:1;translate:0 0;scale:1}
+  }
+  @keyframes ltCardImageEntrance{
+    from{transform:scale(1.09)}
+    to{transform:scale(1)}
+  }
+  .lt-mobile-reveal.lt-mobile-card-in{
+    animation:ltCardEntrance .62s cubic-bezier(.2,.65,.28,1) backwards;
+    transform-origin:center 65%;
+    animation-delay:0ms;
+  }
+  .lt-mobile-reveal.lt-mobile-card-in:nth-child(even){animation-delay:110ms}
+  .mobile-quick-services>.lt-mobile-card-in:nth-child(3){animation-delay:150ms}
+  .mobile-quick-services>.lt-mobile-card-in:nth-child(4){animation-delay:210ms}
+  .mobile-quick-services>.lt-mobile-card-in:nth-child(5){animation-delay:270ms}
+  .lt-mobile-card-in .destination-photo>img,
+  .lt-mobile-card-in .service-card-photo>img,
+  .lt-mobile-card-in .experience-route-photo>img,
+  .lt-mobile-card-in .vehicle-image>img,
+  .lt-mobile-card-in .lux-car-photo>img{
+    animation:ltCardImageEntrance .85s cubic-bezier(.2,.65,.28,1) backwards;
+    animation-delay:inherit;
+  }
+  .lt-mobile-card-in:focus-within,
+  .lt-mobile-card-in:focus-within img{animation:none}
+  .destination-card,.service-photo-card,.fleetcard,.fleet-refined-card,
+  .lux-fleet-card,.experience-route,.experience-options>article{
+    transition:transform .16s ease-out,box-shadow .18s ease-out;
+  }
+  .destination-card:active,.service-photo-card:active,.experience-route:active,
+  .fleetcard:active,.fleet-refined-card:active,.lux-fleet-card:active{
+    transform:scale(.975);
+  }
+}
