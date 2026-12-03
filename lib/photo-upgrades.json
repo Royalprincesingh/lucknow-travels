@@ -8,7 +8,13 @@
     "Charminar|Hyderabad, Telangana": "charminar",
     "Jama Masjid|Delhi": "jama-masjid-delhi",
     "Jodhpur|Rajasthan": "jodhpur",
-    "Mysuru|Karnataka": "mysuru"
+    "Mysuru|Karnataka": "mysuru",
+    "Vrindavan|Uttar Pradesh": "vrindavan",
+    "Chota Imambara|Lucknow, Uttar Pradesh": "chota-imambara",
+    "Gorakhpur|Uttar Pradesh": "gorakhpur",
+    "Jhansi|Uttar Pradesh": "jhansi",
+    "Jama Masjid|Agra, Uttar Pradesh": "jama-masjid-agra",
+    "Chitrakoot|Uttar Pradesh": "chitrakoot"
   },
   "responsive": {
     "destinations/ajmer-sharif": [
@@ -100,6 +106,36 @@
       640,
       1280,
       3840
+    ],
+    "destinations/vrindavan": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/chota-imambara": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/gorakhpur": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/jhansi": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/jama-masjid-agra": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/chitrakoot": [
+      640,
+      1280,
+      3840
     ]
   },
   "credits": {
@@ -116,6 +152,48 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "changes": "Cropped to 16:9 and resized to WebP; adapted photographs remain CC BY-SA 4.0."
+    },
+    "destinations/vrindavan": {
+      "author": "Uddalak Das",
+      "source": "https://commons.wikimedia.org/wiki/File:Prem_Mandir,_Vrindavan.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Cropped and resized to WebP; adapted photograph distributed under the original license."
+    },
+    "destinations/chota-imambara": {
+      "author": "StoriesofKabeera",
+      "source": "https://commons.wikimedia.org/wiki/File:Chota.Imambara.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Cropped and resized to WebP; adapted photograph distributed under the original license."
+    },
+    "destinations/gorakhpur": {
+      "author": "Genysis9125",
+      "source": "https://commons.wikimedia.org/wiki/File:Gorakhnath_mandir_in_Gorakhpur.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Cropped and resized to WebP; adapted photograph distributed under the original license."
+    },
+    "destinations/jhansi": {
+      "author": "Shahrukhalam334",
+      "source": "https://commons.wikimedia.org/wiki/File:Jhansi_fort_and_view_of_jhansi_city.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Cropped and resized to WebP; adapted photograph distributed under the original license."
+    },
+    "destinations/jama-masjid-agra": {
+      "author": "DeepanjanGhosh",
+      "source": "https://commons.wikimedia.org/wiki/File:Jami_Masjid_Agra.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Cropped and resized to WebP; adapted photograph distributed under the original license."
+    },
+    "destinations/chitrakoot": {
+      "author": "SnehaShrivastava",
+      "source": "https://commons.wikimedia.org/wiki/File:GUPT_GODAVARI_AT_CHITRAKOOT.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Cropped and resized to WebP; adapted photograph distributed under the original license."
     }
   }
 }
