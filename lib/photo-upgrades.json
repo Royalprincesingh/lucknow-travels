@@ -6,7 +6,9 @@
     "Srinagar|Jammu & Kashmir": "srinagar",
     "Rishikesh|Uttarakhand": "rishikesh",
     "Charminar|Hyderabad, Telangana": "charminar",
-    "Jama Masjid|Delhi": "jama-masjid-delhi"
+    "Jama Masjid|Delhi": "jama-masjid-delhi",
+    "Jodhpur|Rajasthan": "jodhpur",
+    "Mysuru|Karnataka": "mysuru"
   },
   "responsive": {
     "destinations/ajmer-sharif": [
@@ -88,6 +90,32 @@
       640,
       1280,
       3840
+    ],
+    "destinations/jodhpur": [
+      640,
+      1280,
+      3840
+    ],
+    "destinations/mysuru": [
+      640,
+      1280,
+      3840
     ]
+  },
+  "credits": {
+    "destinations/jodhpur": {
+      "author": "Kronnied",
+      "source": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Mehrangarh_Fort,_Jodhpur,_Rajasthan.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Cropped to 16:9 and resized to WebP; adapted photographs remain CC BY-SA 4.0."
+    },
+    "destinations/mysuru": {
+      "author": "Gana P Nambiar",
+      "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Mysore_Palace,_Mysore,_Karnataka,_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Cropped to 16:9 and resized to WebP; adapted photographs remain CC BY-SA 4.0."
+    }
   }
 }
