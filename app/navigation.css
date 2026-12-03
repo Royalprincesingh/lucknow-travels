@@ -1,0 +1,51 @@
+/* Final navigation layout. Loaded after the legacy and mobile styles. */
+.luxury-header{position:relative;z-index:40;width:100%;background:linear-gradient(105deg,#03271f,#09392c 70%,#052e25);border-bottom:2px solid #bf824a}
+.luxury-header .luxury-nav{position:relative;display:grid;grid-template-areas:"brand links actions";grid-template-columns:clamp(190px,15.5vw,260px) minmax(0,1fr) max-content;align-items:center;justify-content:normal;gap:clamp(10px,1.1vw,20px);width:min(1800px,calc(100% - 48px));min-width:0;min-height:88px;padding:8px 0;margin-inline:auto}
+.luxury-header .luxury-brand{grid-area:brand;justify-self:start;display:flex;align-items:center;min-width:0;max-width:100%;width:100%;padding:0;margin:0}
+.luxury-header .luxury-logo-art{width:86%;height:32px;margin-bottom:-2px}
+.luxury-header .luxury-brand>span{font-size:clamp(20px,1.55vw,27px);line-height:1.07;letter-spacing:-.035em;white-space:nowrap}
+.luxury-header .luxury-brand small{font-size:clamp(6.5px,.52vw,9px);letter-spacing:.10em;gap:6px;margin-top:5px}
+.luxury-header .luxury-brand small::before,.luxury-header .luxury-brand small::after{width:12px;flex:none}
+.luxury-header .luxury-navlinks{grid-area:links;position:static;display:flex;align-items:center;justify-content:center;flex-flow:row wrap;gap:3px;min-width:0;max-width:100%;padding:0;background:none;border:0;border-radius:0}
+.luxury-header .luxury-navlinks>a{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:40px;padding:8px clamp(5px,.52vw,10px);font-size:clamp(12px,.79vw,15px);line-height:1.25;font-weight:600;letter-spacing:0;color:#fff8eb;border:1px solid transparent;border-radius:30px;white-space:nowrap}
+.luxury-header .luxury-navlinks>a.current{background:linear-gradient(110deg,#f0d2a0,#c98b47);color:#092d23;border-color:#f1cf95}
+.luxury-header .luxury-navlinks>a:hover:not(.current){background:#ffffff0e;color:#f4cb8d}
+.luxury-header .luxury-contact-actions{grid-area:actions;justify-self:end;display:flex;align-items:center;gap:8px;flex:none;min-width:0;max-width:100%}
+.luxury-header .luxury-phone,.luxury-header .luxury-chat{display:inline-flex;align-items:center;justify-content:center;flex:none;gap:7px;height:40px;min-width:0;width:auto;padding:0 12px;white-space:nowrap;font-size:12px;line-height:1.2;font-weight:600;border-radius:40px}
+.luxury-header .luxury-phone{color:#fff6e4;border:1px solid #cba775}
+.luxury-header .luxury-chat{color:#fff9ec;background:linear-gradient(115deg,#a65628,#bd773b)}
+.luxury-header .luxury-menu{grid-area:menu;display:none;margin:0}
+.luxury-header a:focus-visible,.luxury-header button:focus-visible{outline:2px solid #f1cf95;outline-offset:3px}
+@media (min-width:1100px) and (max-width:1359px){
+ .luxury-header .luxury-nav{grid-template-areas:"brand actions" "links links";grid-template-columns:minmax(0,1fr) max-content;gap:3px 16px;min-height:0;padding:8px 0 7px}
+ .luxury-header .luxury-brand{width:230px}
+ .luxury-header .luxury-navlinks{border-top:1px solid #d9b47b38;padding-top:5px;gap:6px;justify-content:center}
+ .luxury-header .luxury-navlinks>a{font-size:13px;min-height:36px;padding:6px 11px}
+}
+@media (max-width:1099px){
+ .luxury-header .luxury-nav{grid-template-areas:"brand menu actions";grid-template-columns:minmax(0,1fr) max-content max-content;width:calc(100% - 32px);min-height:76px;gap:10px;padding:7px 0}
+ .luxury-header .luxury-brand{width:min(240px,100%)}
+ .luxury-header .luxury-menu{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:42px;width:auto;padding:0 12px;background:#ffffff08;color:#fff6e5;border:1px solid #d9b47b;border-radius:10px;flex:none}
+ .luxury-header .mobile-menu-icon{display:block;width:21px;height:21px}
+ .luxury-header .desktop-menu-label{display:inline;font-size:13px}
+ .luxury-header .luxury-navlinks{display:none;position:absolute;top:100%;inset-inline:0;z-index:45;flex-direction:column;flex-wrap:nowrap;align-items:stretch;justify-content:flex-start;gap:4px;padding:10px;max-height:calc(100vh - 95px);max-height:calc(100dvh - 95px);overflow-y:auto;overscroll-behavior:contain;background:#07382b;border:1px solid #b98b51;border-radius:0 0 14px 14px;box-shadow:0 14px 30px #06231d35}
+ .luxury-header .luxury-navlinks.open{display:flex}
+ .luxury-header .luxury-navlinks>a{justify-content:flex-start;min-height:44px;padding:10px 14px;border-radius:9px;font-size:14px}
+}
+@media (max-width:680px){
+ .luxury-header .luxury-nav{width:calc(100% - 28px);min-height:68px;gap:8px}
+ .luxury-header .luxury-brand{width:min(210px,100%);max-width:100%}
+ .luxury-header .luxury-logo-art{height:25px}
+ .luxury-header .luxury-brand>span{font-size:clamp(15px,4.25vw,20px)}
+ .luxury-header .luxury-brand small{font-size:clamp(6px,1.55vw,8px);gap:4px}
+ .luxury-header .luxury-brand small::before,.luxury-header .luxury-brand small::after{width:8px}
+ .luxury-header .luxury-menu,.luxury-header .luxury-chat{width:42px;height:42px;min-width:42px;min-height:42px;padding:0}
+ .luxury-header .luxury-phone,.luxury-header .luxury-chat>span,.luxury-header .desktop-menu-label{display:none}
+}
+@media (max-width:350px){
+ .luxury-header .luxury-nav{width:calc(100% - 20px);gap:6px}
+ .luxury-header .luxury-menu,.luxury-header .luxury-chat{width:38px;height:40px;min-width:38px;min-height:40px}
+ .luxury-header .luxury-brand>span{font-size:14px}
+ .luxury-header .luxury-brand small{letter-spacing:.04em}
+}
+@media(prefers-reduced-motion:reduce){.luxury-header .luxury-navlinks>a{transition:none}}
