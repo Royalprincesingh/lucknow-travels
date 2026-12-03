@@ -9,9 +9,9 @@ const lucknowTour={name:'Lucknow City Tour',state:'Uttar Pradesh',region:'North'
 function destinationHref(d,packageMode){if(packageMode)return whatsappTools.whatsappLink('Hello Lucknow Travels, I would like a customised tour package for '+d.name+', '+d.state+'. Please share itinerary, available travel dates, transport, accommodation options and total fare.',process.env.NEXT_PUBLIC_WHATSAPP);if(d.region==='Islands')return whatsappTools.whatsappLink('Hello Lucknow Travels, please share travel package and transport options for '+d.name+', '+d.state+'.',process.env.NEXT_PUBLIC_WHATSAPP);return '/?'+new URLSearchParams({trip:'Round trip',pickup:'Lucknow',drop:d.name+', '+d.state}).toString()+'#booking';}
 const BATCH_SIZE=12;
 function DestinationCard({d,packageMode}){
-  return <Link className="destination-card" href={destinationHref(d,packageMode)}>
-    {(d.image||d.photoPath)?<div className="destination-photo"><Photo name={d.photoPath||'destinations/'+d.image} alt={'AI-generated illustrative scene inspired by '+d.name}/><span className="destination-image-label">AI illustration</span></div>:<div className="destination-placeholder"><LuxuryIcon name="pin" size={35}/><span>{d.region.toUpperCase()} INDIA</span></div>}
-    <div className="destination-info"><div><small>{d.state}</small><h3>{d.name}</h3><span>{packageMode?'Enquire for tour package':'Enquire from Lucknow'}</span></div><LuxuryIcon name="arrow" size={20}/></div>
+  return <Link className={"destination-card"+((d.image||d.photoPath)?" destination-has-photo":"")} href={destinationHref(d,packageMode)}>
+    {(d.image||d.photoPath)?<div className="destination-photo"><Photo name={d.photoPath||'destinations/'+d.image} alt={'AI-generated illustrative scene inspired by '+d.name}/><span className="destination-image-label">AI illustration</span><div className="destination-photo-title"><small>{d.state}</small><h3>{d.name}</h3></div></div>:<div className="destination-placeholder"><LuxuryIcon name="pin" size={35}/><span>{d.region.toUpperCase()} INDIA</span></div>}
+    <div className="destination-info"><div>{!(d.image||d.photoPath)&&<><small>{d.state}</small><h3>{d.name}</h3></>}{packageMode&&<p className="destination-trip-note">Custom itinerary · Flexible dates</p>}<span>{packageMode?'Enquire for tour package':'Enquire from Lucknow'}</span></div><LuxuryIcon name="arrow" size={20}/></div>
   </Link>;
 }
 function DestinationBatch({items,packageMode,offset=0}){
