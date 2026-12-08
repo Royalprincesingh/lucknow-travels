@@ -1,0 +1,1 @@
+16 AI-generated illustrative source images (15 destination scenes, one car cabin). Source images approximately 1672x941; 3840x2160 upscaled masters, 1280x720 and 640x360 responsive copies. Not verified documentary photos. Extract in project root after pulling code. Manifest adds seven destination photos and marks all sixteen responsive image sets.
